@@ -17,6 +17,66 @@ body{
     color: black;
     text-decoration: none;
 }
+
+/* Responsive design for tablets and mobile devices */
+
+@media screen and (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .Links {
+        gap: 15px;
+    }
+
+    header nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #hero {
+        padding: 50px 20px;
+    }
+
+    #hero h1 {
+        font-size: 2em;
+    }
+
+    #hero p {
+        font-size: 1em;
+    }
+
+    .benefits-grid,
+    .program-cards,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bg-primary form {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .bg-primary input[type="text"],
+    .bg-primary input[type="email"] {
+        margin-right: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    footer .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    footer nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
 .link:hover {
     color: mediumaquamarine;
 }
