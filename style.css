@@ -1,0 +1,263 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: darkslategrey;
+}
+.Links{
+    text-align: center;
+    padding: 20px;
+}
+.link{
+    margin: 100px;
+    color: black;
+    text-decoration: none;
+}
+.link:hover{
+    color: mediumaquamarine;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+header{
+    background-color: whitesmoke;
+    padding: 20px  0;
+    border-bottom: 1 px solid lightgrey;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1{
+    margin: 0;
+    color: royalblue;/*Health/Fitness primary color*/
+}
+header nav ul{
+    list-style: none;
+    padding: 0,inset-block-start;
+    margin: 0;
+    display: flex;
+}
+header nav ul  li {
+    margin-left: 200px;
+} 
+header nav ul li a{
+    text-decoration: none;
+    color: gray;
+
+    transition: color 0.3s ease;
+}
+header nav ul li a:hover{
+    color: mediumaquamarine;
+}
+#hero{
+    padding: 80px 0;
+    background-image: url('action.jpeg');
+    background-size: cover;
+    background-position: center;
+    color:cornsilk;
+    text-align: center;
+}
+#hero .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+hero-content{
+    margin-bottom: 40px;
+    max-width: 700px;
+}
+#hero h1{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+#hero p{
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+.cta-button{
+    display: inline-block;
+    background-color: green;
+    color: cornsilk;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover{
+    background-color: mediumaquamarine;
+}
+.hero-image img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,1);
+}
+.section{
+    padding: 60px 0;
+    text-align: center;
+}
+.section h2{
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: black;
+}
+.benefits-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.benefit-item{
+    padding: 20px;
+    border: 1px solid wheat;
+    border-radius: 5px;
+}
+
+.benefit-item img{
+    max-width: 80px;
+    height: auto;
+    margin-bottom: 15px;
+}
+.benefit-item h3{
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: grey;
+}
+.bg-light{
+    background-color: violet;
+}
+.program-card{
+    background-color:cornsilk;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 2px rgb(0,0,0,0.05);
+    text-align: left;
+}
+.program-card h3{
+    margin-top: 0;
+    margin-bottom: 15px;
+    color:grey
+}
+.program-card p{
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.learn-more{
+    display: inline-block;
+    text-decoration: none;
+    color: mediumaquamarine;
+    font-weight: bold; 
+    transition: color 0.3s ease;
+}
+.learn-more:hover{
+    color: mediumaquamarine;
+}
+.testimonial-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+.testimonial{
+    background-color:cornsilk;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+.testimonial p.author{
+    text-align: right;
+    font-style: italic;
+    color:gray;
+    margin-top: 15px;
+}
+.bg-primary{
+    background-color: mediumaquamarine;
+    color:cornsilk ;
+    text-align: center;
+    padding: 80px 0;
+}
+.bg-primary h2{
+    color: cornsilk;
+    margin-bottom: 20px;
+}
+.bg-primary p{
+    font-size: 1.2em;
+    margin-bottom:30px ;
+}
+.bg-primary form{
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.bg-primary input[type="text"]
+.bg-primary input[type="email"]{
+    padding: 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    flex-grow: 1;
+}
+.bg-primary button[type="submit"]{
+    background-color: cornsilk;
+    color: mediumaquamarine;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.bg-primary button[type="submit"]:hover{
+    background-color: wheat;
+}
+footer{
+    background-color: darkgrey;
+    color: cornsilk;
+    padding: 30px 0;
+    text-align: center;
+}
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+footer nav ul li{
+    margin-left: 20px;
+}
+footer nav ul li a{
+    text-decoration: none;
+    color: wheat;
+    transition: color 0.3s ease;
+}
+footer nav ul li a:hover{
+    color: cornsilk;
+}
+.social-media{
+    text-align: center;
+    margin-top: 20px;/*Add some space above the icons*/
+}
+.social-media a{
+    display: inline-block;/*Display links side by side*/
+    margin: 0 10px;/*Add spacing between the icons*/
+}
+.social-media img{
+width: 32px;/*set the width of the icons*/
+height: 32px;/*set the height of the icons*/
+opacity: 0.7;/*Make icons slightly transparent*/
+transition:opacity 0.3s ease;/*Smoothly transition the opacity on hover*/
+}
+.social-media img:hover{
+    opacity: 1.0;/*Make the icons fully opaque on hover*/
+}
